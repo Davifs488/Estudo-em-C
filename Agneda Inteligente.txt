@@ -1,0 +1,216 @@
+Versão 1.0
+
+Vamos começar com o básico.
+
+========================================
+        AGENDA INTELIGENTE
+========================================
+
+1 - Novo Compromisso
+2 - Listar Compromissos
+3 - Pesquisar
+4 - Alterar
+5 - Excluir
+6 - Salvar
+7 - Carregar
+
+0 - Sair
+
+Cada compromisso terá um código único.
+
+Exemplo:
+
+Código: 15
+
+Título:
+Reunião Comercial
+
+Descrição:
+Apresentar orçamento ao cliente
+
+Data:
+15/08/2026
+
+Hora:
+14:30
+
+Local:
+Empresa ABC
+Versão 2.0
+
+Depois vamos adicionar prioridade.
+
+Prioridade
+
+1 - Alta
+
+2 - Média
+
+3 - Baixa
+
+Assim a agenda poderá ordenar automaticamente os compromissos.
+
+Versão 3.0
+
+Status
+
+Pendente
+
+Em andamento
+
+Concluído
+
+Cancelado
+Versão 4.0
+
+Categorias
+
+Trabalho
+
+Estudo
+
+Saúde
+
+Financeiro
+
+Pessoal
+
+Outros
+Versão 5.0
+
+Pesquisa
+
+Pesquisar por
+
+Código
+
+Título
+
+Data
+
+Local
+
+Categoria
+Versão 6.0
+
+Relatórios
+
+Mostrar
+
+Compromissos de Hoje
+
+Compromissos da Semana
+
+Compromissos do Mês
+
+Compromissos Atrasados
+
+Compromissos Concluídos
+Versão 7.0
+
+Lembretes
+
+Quando abrir o programa:
+
+===================================
+
+VOCÊ POSSUI
+
+3
+
+COMPROMISSOS PARA HOJE
+
+===================================
+Versão 8.0
+
+Calendário
+
+Julho
+
+Seg Ter Qua Qui Sex Sab Dom
+
+ 1   2   3   4   5
+
+ 6   7   8   9  10
+
+...
+Versão 9.0
+
+Login
+
+Usuário
+
+Senha
+
+Cada usuário terá sua própria agenda.
+
+Versão 10.0
+
+Relatório
+
+Gerar
+
+Agenda da Semana
+
+Agenda do Mês
+
+Agenda Completa
+Organização do projeto
+AgendaInteligente/
+
+main.c
+
+agenda.c
+
+agenda.h
+
+arquivo.c
+
+arquivo.h
+
+relatorio.c
+
+relatorio.h
+
+login.c
+
+login.h
+
+util.c
+
+util.h
+
+agenda.dat
+O que você aprenderá
+
+Ao desenvolver esse projeto, você praticará:
+
+struct
+funções
+vetores
+menus
+modularização (.c e .h)
+manipulação de arquivos
+ordenação
+pesquisa
+datas e horas
+validação de entradas
+relatórios
+organização de projetos em C
+Como vamos desenvolver
+
+Não vou entregar um código pronto de uma vez.
+
+Vamos construir como um projeto profissional, etapa por etapa.
+
+Em cada etapa eu vou:
+
+Explicar o conceito.
+Mostrar onde inserir o código.
+Explicar por que ele foi escrito daquela forma.
+Garantir que o programa continue compilando.
+Fazer pequenas melhorias antes de seguir para a próxima etapa.
+
+Assim, no final, você terá um projeto funcional e entenderá cada parte do código, o que é muito mais valioso do que apenas copiar uma solução pronta.
+
+Minha sugestão: antes de criar a Agenda Inteligente, vamos criar a estrutura de pastas (main.c, agenda.c, agenda.h etc.) desde o início. Isso já acostuma você a desenvolver projetos organizados, como é feito em empresas.
